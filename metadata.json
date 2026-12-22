@@ -1,0 +1,8 @@
+{
+  "name": "Remix SMART QUEUE",
+  "description": "Smart queue-based ticket booking and FIFO management system with live visualization, admin controls, SQLite persistence, and an interactive Queue Data Structure lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
